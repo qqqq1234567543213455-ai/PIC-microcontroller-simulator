@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\DIPLOM\\dip1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0B9DCBD-2F67-44D5-B39F-12805588C9B9}|dip\\dip.csproj|d:\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\diplom\\dip1\\dip\\main_window.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0B9DCBD-2F67-44D5-B39F-12805588C9B9}|dip\\dip.csproj|solutionrelative:dip\\main_window.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0B9DCBD-2F67-44D5-B39F-12805588C9B9}|dip\\dip.csproj|D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\DIPLOM\\dip1\\dip\\main_window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F0B9DCBD-2F67-44D5-B39F-12805588C9B9}|dip\\dip.csproj|solutionrelative:dip\\main_window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0B9DCBD-2F67-44D5-B39F-12805588C9B9}|dip\\dip.csproj|d:\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\diplom\\dip1\\dip\\main_window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0B9DCBD-2F67-44D5-B39F-12805588C9B9}|dip\\dip.csproj|solutionrelative:dip\\main_window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0B9DCBD-2F67-44D5-B39F-12805588C9B9}|dip\\dip.csproj|d:\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\diplom\\dip1\\dip\\mic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0B9DCBD-2F67-44D5-B39F-12805588C9B9}|dip\\dip.csproj|solutionrelative:dip\\mic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0B9DCBD-2F67-44D5-B39F-12805588C9B9}|dip\\dip.csproj|d:\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\diplom\\dip1\\dip\\execution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0B9DCBD-2F67-44D5-B39F-12805588C9B9}|dip\\dip.csproj|solutionrelative:dip\\execution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main_window.Designer.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\DIPLOM\\dip1\\dip\\Main_window.Designer.cs",
+              "RelativeDocumentMoniker": "dip\\Main_window.Designer.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\DIPLOM\\dip1\\dip\\Main_window.Designer.cs",
+              "RelativeToolTip": "dip\\Main_window.Designer.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAgwLQCAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T16:59:26.685Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Main_window.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\DIPLOM\\dip1\\dip\\Main_window.cs",
+              "RelativeDocumentMoniker": "dip\\Main_window.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\DIPLOM\\dip1\\dip\\Main_window.cs",
+              "RelativeToolTip": "dip\\Main_window.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAAmwB4AAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T22:25:21.736Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "mic.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\DIPLOM\\dip1\\dip\\mic.cs",
+              "RelativeDocumentMoniker": "dip\\mic.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\DIPLOM\\dip1\\dip\\mic.cs",
+              "RelativeToolTip": "dip\\mic.cs",
+              "ViewState": "AQIAAE0BAAAAAAAAAAAAwBUCAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T13:39:09.92Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Main_window.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\DIPLOM\\dip1\\dip\\Main_window.cs",
+              "RelativeDocumentMoniker": "dip\\Main_window.cs",
+              "ToolTip": "C:\\Users\\snachi\\Desktop\\DIPLOM\\dip1\\dip\\Main_window.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T02:06:45.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "execution.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\DIPLOM\\dip1\\dip\\execution.cs",
+              "RelativeDocumentMoniker": "dip\\execution.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0441\u0434\u0430\u043D\u044B\\DIPLOM\\dip1\\dip\\execution.cs",
+              "RelativeToolTip": "dip\\execution.cs",
+              "ViewState": "AQIAAH4AAAAAAAAAAAAkwHcAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T18:19:55.967Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

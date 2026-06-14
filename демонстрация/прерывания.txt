@@ -1,0 +1,47 @@
+goto start	
+nop
+nop
+nop
+goto intrapt
+start
+	banksel OSCCON
+	movlw 0x01
+	movwf OSCCON
+
+	banksel WDTCON
+	movlw 0x01
+	movwf WDTCON
+
+
+	banksel TRISB
+	movlw 0xFF
+	movwf TRISB
+
+	movlw 0xFF
+	banksel IOCB
+	movwf IOCB
+
+	banksel ANSEL
+	clrf ANSELH
+	banksel OPTION_REG
+
+	movlw 0x28
+	movwf OPTION_REG	;TMR0 увеличивается при спадающем фронте
+
+	bcf STATUS, 5		;Выбор банка данных 00
+	movlw 0x08
+	movwf INTCON 	;7 - разрешает все прерывания и 5 - разрешает прерывания от TMR0
+	movlw 0xF6
+	movwf TMR0		;устанавливаетм начальное значение
+	banksel PORTA
+m1         
+	nop
+	goto m1   
+
+
+intrapt
+	banksel PORTA
+	movlw 0x08
+	movwf INTCON
+	RETFIE
+	

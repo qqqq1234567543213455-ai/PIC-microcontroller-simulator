@@ -1,0 +1,34 @@
+movlw 0x00
+banksel TRISD
+movwf TRISD
+movlw 0x01
+movwf TRISB
+banksel ANSELH  		;выбор банка данных для  ANSELH  
+clrf ANSELH				;выставить все 0  (0 - цифровой ввод, 1 – аналоговый ввод)
+banksel PORTD
+
+to1
+	movlw 0x07			; загрузить константу 0x55 в WREG
+	movwf PORTD 		; записать WREG в PORTD
+cycle1
+	CLRWDT 				; очистить сторожевой таймер
+pause1
+	decfsz 20,1		; уменьшить значение count1 на 1
+	goto pause1 		; перейти к метке pause, если count1 не равно 0
+	
+	rlf PORTD,1 		; сдвинуть содержимое PORTD на 1 бит влево
+	btfss PORTB,0
+	goto cycle1
+
+	movlw 0x07			; загрузить константу 0x01 в WREG
+	movwf PORTD 		; записать WREG в PORTD
+cycle2
+	CLRWDT 				; очистить сторожевой таймер
+pause2
+	decfsz 20,1		; уменьшить значение count1 на 1
+	goto pause2 		; перейти к метке pause, если count1 не равно 0
+	
+	rrf PORTD,1 		; сдвинуть содержимое PORTD на 1 бит влево
+	btfss PORTB,0
+	goto to1
+	goto cycle2

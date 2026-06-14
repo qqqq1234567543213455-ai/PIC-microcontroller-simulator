@@ -1,0 +1,27 @@
+goto start
+nop
+nop
+nop
+goto m2
+start 
+	bsf STATUS, 5		;Выбор банка данных 01
+	movlw 0x08
+	movwf OPTION_REG	;TMR0 увеличивается при спадающем фронте
+
+	bcf STATUS, 5		;Выбор банка данных 00
+	movlw 0xA0
+	movwf INTCON 	;7 - разрешает все прерывания и 5 - разрешает прерывания от TMR0
+	movlw 0xF6
+	movwf TMR0		;устанавливаетм начальное значение
+
+m1         
+	NOP			;ожидаем срабатывания таймера
+	goto m1   
+      
+m2 	
+	movlw 0x20
+	movwf INTCON		;7 - разрешает все прерывания и 5 - разрешает прерывания от TMR0
+	movlw 0xF6
+	movwf TMR0		;устанавливаетм начальное значение
+	RETFIE		;возврат из прерывания
+	END

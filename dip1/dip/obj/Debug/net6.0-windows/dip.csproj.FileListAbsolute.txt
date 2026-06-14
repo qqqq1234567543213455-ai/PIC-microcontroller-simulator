@@ -1,0 +1,50 @@
+C:\Users\snachi\Desktop\dip\dip\bin\Debug\net6.0-windows\dip.exe
+C:\Users\snachi\Desktop\dip\dip\bin\Debug\net6.0-windows\dip.deps.json
+C:\Users\snachi\Desktop\dip\dip\bin\Debug\net6.0-windows\dip.runtimeconfig.json
+C:\Users\snachi\Desktop\dip\dip\bin\Debug\net6.0-windows\dip.dll
+C:\Users\snachi\Desktop\dip\dip\bin\Debug\net6.0-windows\dip.pdb
+C:\Users\snachi\Desktop\dip\dip\obj\Debug\net6.0-windows\dip.Form1.resources
+C:\Users\snachi\Desktop\dip\dip\obj\Debug\net6.0-windows\dip.csproj.GenerateResource.cache
+C:\Users\snachi\Desktop\dip\dip\obj\Debug\net6.0-windows\dip.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\snachi\Desktop\dip\dip\obj\Debug\net6.0-windows\dip.AssemblyInfoInputs.cache
+C:\Users\snachi\Desktop\dip\dip\obj\Debug\net6.0-windows\dip.AssemblyInfo.cs
+C:\Users\snachi\Desktop\dip\dip\obj\Debug\net6.0-windows\dip.csproj.CoreCompileInputs.cache
+C:\Users\snachi\Desktop\dip\dip\obj\Debug\net6.0-windows\dip.dll
+C:\Users\snachi\Desktop\dip\dip\obj\Debug\net6.0-windows\refint\dip.dll
+C:\Users\snachi\Desktop\dip\dip\obj\Debug\net6.0-windows\dip.pdb
+C:\Users\snachi\Desktop\dip\dip\obj\Debug\net6.0-windows\dip.genruntimeconfig.cache
+C:\Users\snachi\Desktop\dip\dip\obj\Debug\net6.0-windows\ref\dip.dll
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\dip.csproj.GenerateResource.cache
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\dip.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\dip.AssemblyInfoInputs.cache
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\dip.AssemblyInfo.cs
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\dip.csproj.CoreCompileInputs.cache
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\bin\Debug\net6.0-windows\dip.exe
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\bin\Debug\net6.0-windows\dip.deps.json
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\bin\Debug\net6.0-windows\dip.runtimeconfig.json
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\bin\Debug\net6.0-windows\dip.dll
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\bin\Debug\net6.0-windows\dip.pdb
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\dip.dll
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\refint\dip.dll
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\dip.pdb
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\dip.genruntimeconfig.cache
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\ref\dip.dll
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\dip.Main_window.resources
+C:\Users\snachi\Desktop\DIPLOM\dip\dip\obj\Debug\net6.0-windows\dip.Properties.Resources.resources
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\bin\Debug\net6.0-windows\dip.exe
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\bin\Debug\net6.0-windows\dip.deps.json
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\bin\Debug\net6.0-windows\dip.runtimeconfig.json
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\bin\Debug\net6.0-windows\dip.dll
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\bin\Debug\net6.0-windows\dip.pdb
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\dip.Main_window.resources
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\dip.Properties.Resources.resources
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\dip.csproj.GenerateResource.cache
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\dip.GeneratedMSBuildEditorConfig.editorconfig
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\dip.AssemblyInfoInputs.cache
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\dip.AssemblyInfo.cs
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\dip.csproj.CoreCompileInputs.cache
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\dip.dll
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\refint\dip.dll
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\dip.pdb
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\dip.genruntimeconfig.cache
+D:\Рабочий стол\сданы\DIPLOM\dip1\dip\obj\Debug\net6.0-windows\ref\dip.dll
